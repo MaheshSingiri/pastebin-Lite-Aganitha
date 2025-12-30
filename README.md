@@ -1,0 +1,12 @@
+
+# Pastebin Lite
+
+## Run
+npm install
+npm run dev
+
+## Env
+Create .env.local:
+NEXT_PUBLIC_BASE_URL=http://localhost:3000
+KV_REST_API_URL=local
+KV_REST_API_TOKEN=local
